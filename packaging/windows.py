@@ -149,9 +149,16 @@ def build():
     archives = dependencies()
     with tempfile.TemporaryDirectory(dir=BUILD, prefix="candidate-") as tmp:
         folder = Path(tmp)
+        # Hosted runners also put other applications' OpenSSL DLLs on PATH.
+        # Restrict only the bundler, keeping the native dependency checks intact.
+        python = Path(sys.executable).parent
+        search = [python / 'DLLs', python, python / 'Lib/site-packages/PySide6',
+                  Path(os.environ['SystemRoot']) / 'System32']
+        env = dict(os.environ, PATH=os.pathsep.join(map(str, search)),
+                   PYINSTALLER_CONFIG_DIR=str(folder / 'cache'))
         subprocess.run([sys.executable, "-m", "PyInstaller", "--distpath", str(folder),
                         "--workpath", str(folder / "work"), "packaging/portable.spec"],
-                       check=True, cwd=ROOT, env=dict(os.environ, PYINSTALLER_CONFIG_DIR=str(folder / "cache")))
+                       check=True, cwd=ROOT, env=env)
         package(folder / APP, folder / PORTABLE, archives)
         test_package(folder / PORTABLE)
         source_archive(folder / SOURCE, archives)
