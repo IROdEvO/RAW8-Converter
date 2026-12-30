@@ -1,0 +1,50 @@
+{
+  "Python-3.12.16.tar.xz": [
+    "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tar.xz",
+    "b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+  ],
+  "colorama-0.4.6.tar.gz": [
+    "https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz",
+    "08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44"
+  ],
+  "numpy-2.3.5.tar.gz": [
+    "https://files.pythonhosted.org/packages/76/65/21b3bc86aac7b8f2862db1e808f1ea22b028e30a225a34a5ede9bf8678f2/numpy-2.3.5.tar.gz",
+    "784db1dcdab56bf0517743e746dfb0f885fc68d948aba86eeec2cba234bdf1c0"
+  ],
+  "packaging-26.4.tar.gz": [
+    "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz",
+    "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
+  ],
+  "pyinstaller-6.22.3.tar.gz": [
+    "https://files.pythonhosted.org/packages/63/41/f90302845945abd4ed647933ff5ee7c6ac93983187be67f897b6cb613331/pyinstaller-6.22.3.tar.gz",
+    "05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d"
+  ],
+  "pyqtgraph-0.14.0.tar.gz": [
+    "https://codeload.github.com/pyqtgraph/pyqtgraph/tar.gz/refs/tags/pyqtgraph-0.14.0",
+    "30f41a2f27ec41fb7d4442dbb150b004520ba83e777cdf5bb9cce0d18017424f"
+  ],
+  "pyside-setup-everywhere-src-6.10.1.tar.xz": [
+    "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.10.1-src/pyside-setup-everywhere-src-6.10.1.tar.xz",
+    "fd54f40853d61dfd845dbb40d4f89fbd63df5ed341b3d9a2c77bb5c947a0a838"
+  ],
+  "python-build-standalone-20261215.tar.gz": [
+    "https://codeload.github.com/astral-sh/python-build-standalone/tar.gz/refs/tags/20261215",
+    "05b0f102c23732e11ebeab2a65e5e16c378cd786eaf59c4337772ec15f023fb0"
+  ],
+  "qtbase-everywhere-src-6.10.1.tar.xz": [
+    "https://download.qt.io/archive/qt/6.10/6.10.1/submodules/qtbase-everywhere-src-6.10.1.tar.xz",
+    "5a6226f7e23db51fdc3223121eba53f3f5447cf0cc4d6cb82a3a2df7a65d265d"
+  ],
+  "qtsvg-everywhere-src-6.10.1.tar.xz": [
+    "https://download.qt.io/archive/qt/6.10/6.10.1/submodules/qtsvg-everywhere-src-6.10.1.tar.xz",
+    "c02f355a58f3bbcf404a628bf488b6aeb2d84a94c269afdb86f6e529343ab01f"
+  ],
+  "qttranslations-everywhere-src-6.10.1.tar.xz": [
+    "https://download.qt.io/archive/qt/6.10/6.10.1/submodules/qttranslations-everywhere-src-6.10.1.tar.xz",
+    "8e49a2df88a12c376a479ae7bd272a91cf57ebb4e7c0cf7341b3565df99d2314"
+  ],
+  "setuptools-84.2.1.tar.gz": [
+    "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz",
+    "3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc"
+  ]
+}
